@@ -21,7 +21,7 @@ yes, I know grounded threats dont work. but i did it as an Homage to barney erro
 
 # Repository is getting kept By Approximaster Studios 2004
 NEW WEBSITE:
-[Approximaster Studios 2004 - GoSpeech](https://netgames.approximasterstudios2004.ddnsgeek.com/GoSpeech)
+[Approximaster Studios 2004 - GoSpeech](https://netgames.approximasterstudios2004.ddnsgeek.com/GoSpeech-Revived)
 
 official website:
 [InterestingUninteresting - GoSpeech COUGH EDITION / WARNING: CRINGE](https://interestinguninteresting.neocities.org/GoSpeech)
