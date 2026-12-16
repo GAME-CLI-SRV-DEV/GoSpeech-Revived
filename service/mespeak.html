@@ -149,8 +149,12 @@
 
   </script>
 	<style>
+		                     @font-face {
+                               font-family: comicSans; /* set name */
+                               src: url(https://raw.githubusercontent.com/grapemen/GoSpeech/refs/heads/main/comic-sans.woff); /* url of the font */
+                     }
 		body {
-			font-family: 'Comic Sans MS', cursive, sans-serif;
+			font-family: comicSans;
 			margin: 0;
 			padding: 0;
 			background-color: #f4f4f4;
@@ -315,16 +319,16 @@
 		<option value="zh-yue">zh-yue - Cantonese Chinese</option>
 	</select>
 			<label for="text">Text to quickspeak:</label>
-			<textarea type="text" name="text" placeholder="Enter text here" style="font-family: 'Comic Sans MS';"></textarea>
+			<textarea type="text" name="text" placeholder="Enter text here" style="font-family: comicSans;"></textarea>
 <label for="amplitude">Amplitude:</label>
-<textarea type="text" name="amplitude" placeholder="Enter amplitude here" style="font-family: 'Comic Sans MS';">100</textarea>
+<textarea type="text" name="amplitude" placeholder="Enter amplitude here" style="font-family: comicSans;">100</textarea>
 <label for="pitch">Pitch:</label>
-<textarea type="text" name="pitch" placeholder="Enter pitch here" style="font-family: 'Comic Sans MS';">50</textarea>
+<textarea type="text" name="pitch" placeholder="Enter pitch here" style="font-family: comicSans;">50</textarea>
 <label for="speed">Speed:</label>
-<textarea type="text" name="speed" placeholder="Enter speed here" style="font-family: 'Comic Sans MS';">175</textarea>
+<textarea type="text" name="speed" placeholder="Enter speed here" style="font-family: comicSans;">175</textarea>
 <label for="wordgap">Word Gap:</label>
-<textarea type="text" name="wordgap" placeholder="Enter word gap here" style="font-family: 'Comic Sans MS';">0</textarea>
-			<button type="submit" id="synthesizeButton" style="background-color: #d95e00; font-family: 'Comic Sans MS';">Synthesize</button>
+<textarea type="text" name="wordgap" placeholder="Enter word gap here" style="font-family: comicSans;">0</textarea>
+			<button type="submit" id="synthesizeButton" style="background-color: #d95e00; font-family: comicSans;">Synthesize</button>
 		</form>
 	</div>
 
