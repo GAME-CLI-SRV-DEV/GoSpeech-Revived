@@ -1,4 +1,8 @@
 # GoSpeech Revived
+> [!CAUTION]
+> VoiceForge will be removed on December 22 2026, due to Server shutdown.\
+> Voiceforge / Third Pillar LLC is considered a traitor for silvagunner, garfielf, barney error community.
+
 forked repository.
 
 # Why did you fork that repository in first place?
