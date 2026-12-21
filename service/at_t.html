@@ -241,14 +241,14 @@
 		<form id="quickspeakForm">
             <label for="voiceSelect">Choose a voice:</label>
 			<select id="voiceSelect"><option selected="" hidden="" value="2-2-1">Select a voice</option>
-    <option class="bold">English US</option>
-	<option value="1">Crystal</option>
-	<option value="2">Mike</option>
-	<option value="3">Claire</option>
-	<option value="4">Rich</option>
-	<option class="bold">English UK</option>
-	<option value="5">Audrey</option>
-	<option value="6">Charles</option>
+					<option class="bold">English US</option>
+				<option value="1-1-1">Crystal</option>
+				<option value="1-1-2">Mike</option>
+				<option value="1-1-3">Claire</option>
+				<option value="1-1-4">Rich</option>
+				<option class="bold">English UK</option>
+				<option value="1-1-5">Audrey</option>
+				<option value="1-1-6">Charles</option>
 	</select>
 			<button type="button" style="background-color: #d95e00; font-family: comicSans;" id="previewButton">Preview</button>
 
@@ -289,11 +289,11 @@
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech-api.vercel.app/service/oddcast2_makemp3?txt=${encodeURIComponent(inputText)}&eid=1&lid=1&vid=${encodeURIComponent(selectedVoice)}`,
+				url: `https://gospeech.replit.app/service/oddcast_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech-api.vercel.app/service/oddcast2_makemp3?txt=${encodeURIComponent(inputText)}&eid=1&lid=1&vid=${encodeURIComponent(selectedVoice)}`;
+					const audio_url = `https://gospeech.replit.app/service/oddcast_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();

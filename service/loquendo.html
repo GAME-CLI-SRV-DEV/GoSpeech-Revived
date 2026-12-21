@@ -322,11 +322,11 @@ Rate:
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech-api.vercel.app/service/vampitts_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&rate=${encodeURIComponent(rateValue)}&pitch=${encodeURIComponent(pitchValue)}`,
+				url: `https://gospeech.replit.app/service/vampitts_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&rate=${encodeURIComponent(rateValue)}&pitch=${encodeURIComponent(pitchValue)}`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech-api.vercel.app/service/vampitts_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&rate=${encodeURIComponent(rateValue)}&pitch=${encodeURIComponent(pitchValue)}`;
+					const audio_url = `https://gospeech.replit.app/service/vampitts_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&rate=${encodeURIComponent(rateValue)}&pitch=${encodeURIComponent(pitchValue)}`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();
