@@ -9,7 +9,7 @@ var SAPI4 =
 {
 	VoiceLimitations: async function(voiceSelect)
 	{
-		let wav = await fetch("https://gospeech-api.vercel.app/service/speechapi40_voicelimitations?voice=" + encodeURIComponent(voiceSelect));
+		let wav = await fetch("https://gospeech.replit.app/service/speechapi40_voicelimitations?voice=" + encodeURIComponent(voiceSelect));
 		return wav.json();
 	}
 }
@@ -475,11 +475,11 @@ document.addEventListener("DOMContentLoaded", contentLoaded, false);
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech-api.vercel.app/service/speechapi40_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&pitch=${encodeURIComponent(pitchValue)}&rate=${encodeURIComponent(rateValue)}`,
+				url: `https://gospeech.replit.app/service/speechapi40_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&pitch=${encodeURIComponent(pitchValue)}&rate=${encodeURIComponent(rateValue)}`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech-api.vercel.app/service/speechapi40_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&pitch=${encodeURIComponent(pitchValue)}&rate=${encodeURIComponent(rateValue)}`;
+					const audio_url = `https://gospeech.replit.app/service/speechapi40_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&pitch=${encodeURIComponent(pitchValue)}&rate=${encodeURIComponent(rateValue)}`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();

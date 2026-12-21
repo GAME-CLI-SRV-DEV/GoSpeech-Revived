@@ -332,11 +332,11 @@
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech-api.vercel.app/service/ispeech${encodeURIComponent(apiSelected)}_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&speed=${encodeURIComponent(inputSpeed)}&pitch=${encodeURIComponent(inputPitch)}`,
+				url: `https://gospeech.replit.app/service/ispeech${encodeURIComponent(apiSelected)}_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&speed=${encodeURIComponent(inputSpeed)}&pitch=${encodeURIComponent(inputPitch)}`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech-api.vercel.app/service/ispeech${encodeURIComponent(apiSelected)}_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&speed=${encodeURIComponent(inputSpeed)}&pitch=${encodeURIComponent(inputPitch)}`;
+					const audio_url = `https://gospeech.replit.app/service/ispeech${encodeURIComponent(apiSelected)}_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&speed=${encodeURIComponent(inputSpeed)}&pitch=${encodeURIComponent(inputPitch)}`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();

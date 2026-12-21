@@ -398,11 +398,11 @@
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech-api.vercel.app/service/acapela_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}22k_HQ&audio=${encodeURIComponent(selectedAudio)}.raw`,
+				url: `https://gospeech.replit.app/service/acapela_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}22k_HQ&audio=${encodeURIComponent(selectedAudio)}.raw`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech-api.vercel.app/service/acapela_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}22k_HQ&audio=${encodeURIComponent(selectedAudio)}.raw`;
+					const audio_url = `https://gospeech.replit.app/service/acapela_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}22k_HQ&audio=${encodeURIComponent(selectedAudio)}.raw`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();
