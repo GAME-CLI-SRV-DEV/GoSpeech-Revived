@@ -406,11 +406,11 @@
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech.replit.app/service/seediffusion_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`,
+				url: `https://gospeech.replit.app/service/seediffusion_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&server=server1`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech.replit.app/service/seediffusion_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`;
+					const audio_url = `https://gospeech.replit.app/service/seediffusion_makewav?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}&server=server1`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();
@@ -494,7 +494,7 @@
 					const link = document.createElement('a');
                                                    const inputText = $('#textInput').val().replace(/ /g, "_");
 					link.href = currentAudioUrl;
-					link.download = encodeURIComponent(inputText) + '.mp3'; // Hardcoded filename
+					link.download = encodeURIComponent(inputText) + '.wav'; // Hardcoded filename
 					link.click();
 				}
 			});

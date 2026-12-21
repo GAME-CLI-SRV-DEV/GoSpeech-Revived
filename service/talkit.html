@@ -243,21 +243,21 @@
             <label for="voiceSelect">Choose a voice:</label>
 			<select id="voiceSelect"><option selected="" hidden="" value="2-2-1">Select a voice</option>
     <option class="bold">English</option>
-	<option value="20">Choirboy I</option>
-	<option value="21">Choirboy II</option>
-	<option value="10">Colossus</option>
-	<option value="13">Crisper</option>
-	<option value="15">Fast Fred</option>
-	<option value="2">Giant</option>
-	<option value="8">Martian</option>
-	<option value="11">Mellow Yellow</option>
-	<option value="18">Milk Toast</option>
-	<option value="9">Muncklin</option>
-	<option value="17">Nerd</option>
-	<option value="6">Old Woman</option>
-	<option value="7">Robotoid</option>
-	<option value="19">Tipsy</option>
-	<option value="16">Troll</option>
+	<option value="6-1-20">Choirboy I</option>
+	<option value="6-1-21">Choirboy II</option>
+	<option value="6-1-10">Colossus</option>
+	<option value="6-1-13">Crisper</option>
+	<option value="6-1-15">Fast Fred</option>
+	<option value="6-1-2">Giant</option>
+	<option value="6-1-8">Martian</option>
+	<option value="6-1-11">Mellow Yellow</option>
+	<option value="6-1-18">Milk Toast</option>
+	<option value="6-1-9">Muncklin</option>
+	<option value="6-1-17">Nerd</option>
+	<option value="6-1-6">Old Woman</option>
+	<option value="6-1-7">Robotoid</option>
+	<option value="6-1-19">Tipsy</option>
+	<option value="6-1-16">Troll</option>
 	</select>
 			<button type="button" style="background-color: #d95e00; font-family: comicSans;" id="previewButton">Preview</button>
 
@@ -298,11 +298,11 @@
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech.replit.app/service/oddcast2_makemp3?txt=${encodeURIComponent(inputText)}&eid=6&lid=1&vid=${encodeURIComponent(selectedVoice)}`,
+				url: `https://gospeech.replit.app/service/oddcast_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech.replit.app/service/oddcast2_makemp3?txt=${encodeURIComponent(inputText)}&eid=6&lid=1&vid=${encodeURIComponent(selectedVoice)}`;
+					const audio_url = `https://gospeech.replit.app/service/oddcast_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();

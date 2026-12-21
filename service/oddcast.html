@@ -561,11 +561,11 @@
 				return;
 			}
 			$.ajax({
-				url: `https://gospeech.replit.app/service/oddcast_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`,
+				url: `https://gospeech.replit.app/service/oddcast3_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://gospeech.replit.app/service/oddcast_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`;
+					const audio_url = `https://gospeech.replit.app/service/oddcast3_makemp3?text=${encodeURIComponent(inputText)}&voice=${encodeURIComponent(selectedVoice)}`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();
