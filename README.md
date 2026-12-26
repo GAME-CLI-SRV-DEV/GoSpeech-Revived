@@ -3,6 +3,18 @@
 > VoiceForge will be removed on December 22 2026, due to Server shutdown.\
 > Voiceforge / Third Pillar LLC is considered a traitor for silvagunner, garfielf, barney error community.
 
+# Announcement
+yeah, hello guys, i have a little question.
+
+on 2026 Christmas, I think I have found a way to run Cepstral Voices.
+
+the bad news would be that I dont think this includes voiceforge exclusive, considering the policy change that affected flashthemes.net and GoSpeech(My Version), Speech Studio, and Wrapper Offline.
+
+however when I saw code of Wrapper Offline Polished 2.1.1, I saw this kind of snippet that included that link, which is tailscale funnel which connects to desktop operating as NAS.
+
+https://desktop-8d7al34.tail9d80a4.ts.net/tts?voice=Allison&text=Hello%20world
+
+
 forked repository.
 
 # Why did you fork that repository in first place?
