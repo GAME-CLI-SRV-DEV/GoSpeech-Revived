@@ -1,6 +1,6 @@
 # GoSpeech Revived
 > [!CAUTION]
-> VoiceForge will be removed on December 22 2026, due to Server shutdown.\
+> VoiceForge has been removed on December 22 2026, due to Server shutdown. Cepstral was unaffected, but it is not guaranteed to work.\
 > Voiceforge / Third Pillar LLC is considered a traitor for silvagunner, garfielf, barney error community.
 
 # Announcement
@@ -14,7 +14,7 @@ https://desktop-8d7al34.tail9d80a4.ts.net/
 
 the bad news would be that I dont think this includes voiceforge exclusive voices(Like Kidaroo), considering the policy change that affected flashthemes.net and GoSpeech(My Version), Speech Studio, and Wrapper Offline.
 
-this endpoint was api-only, however API-only version was replaced with something usable, so you can try it out! (Totally unstable)
+this endpoint was api-only, however API-only version was replaced with something usable, so you can try it out! (Totally unstable! IT GOES UP AND DOWN, Timed-Out or report HTTP Response 502)
 # introduction
 
 forked repository of Vercel version of GoSpeech(12.10-12.22)
@@ -23,10 +23,10 @@ forked repository of Vercel version of GoSpeech(12.10-12.22)
 GrapeMen Guy Turned it into API and Later Replit Destroyed it
 
 # Alternatives?
-currently, we have https://Lazypy.ro, https://TheToonsOfJosh.github.io/willfromafargenerator
+currently, we have https://Lazypy.ro/tts, https://TheToonsOfJosh.github.io/willfromafargenerator
 
-# then why not use it?
-didnt you know? Lazypy.ro was dead, and willfromafargenerator was placed as a Backup one for Providing Acapela Voices in case this goes down.
+# then why not use them?
+didnt you know? Lazypy.ro was dead on development, and willfromafargenerator was placed as a Backup one for Providing Acapela Voices in case this and gospeech goes down. 
 
 # My Message to replit would be...
 
