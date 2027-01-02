@@ -1,6 +1,6 @@
 # GoSpeech Revived
 > [!CAUTION]
-> VoiceForge has been removed on December 22 2026, due to Server shutdown. Cepstral was unaffected, but it is not guaranteed to work.\
+> VoiceForge has been removed on December 22 2026, due to Server shutdown. Cepstral was unaffected.\
 > Voiceforge / Third Pillar LLC is considered a traitor for silvagunner, garfielf, barney error community.
 
 # Announcement
