@@ -293,7 +293,7 @@
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
-					const audio_url = `https://${encodeURIComponent(server)}/tts?voice=${encodeURIComponent(selectedVoice)}&text=${encodeURIComponent(inputText)}`;
+					const audio_url = `https://${encodeURI(server)}/tts?voice=${encodeURIComponent(selectedVoice)}&text=${encodeURIComponent(inputText)}`;
 						currentAudioUrl = audio_url;
 						audioPlayer.attr('src', currentAudioUrl);
 						audioPlayer.show();
